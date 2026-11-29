@@ -103,7 +103,7 @@
         <div class="card"><h3><small>01</small>Home</h3><p>Your PC's parts, live load, temperatures, health checks, storage, drivers and recent games at a glance.</p></div>
         <div class="card"><h3><small>02</small>PC Optimisation</h3><p>Scan, see what each change does and costs, apply only what you pick, and undo any of it. Startup apps, Windows settings, power plans, storage clean-up, network and DNS, drivers, refresh-rate check.</p></div>
         <div class="card"><h3><small>03</small>Hardware Monitoring</h3><p>CPU, graphics, memory and drive graphs up to 30 minutes, fans, temperature alerts, and a "While you were playing" summary after each game.</p></div>
-        <div class="card"><h3><small>04</small>Controller Centre</h3><p>Stick and trigger tester, deadzones, curves, calibration, profiles and button layouts – plus Game Session, which lets games see your controller as an Xbox, PS4 or PS5 controller.</p></div>
+        <div class="card"><h3><small>04</small>Controller Centre</h3><p>Stick and trigger tester, deadzones, curves, calibration, profiles and button layouts, including back paddles – plus Game Session, which lets games see your controller as an Xbox, PS4 or PS5 controller. Low-battery alerts for wireless controllers, and the session keeps going if your controller drops out or you plug it in to charge.</p></div>
         <div class="card"><h3><small>05</small>Controller Testing</h3><p>Measure polling rate and input timing, compare before and after, and export the results.</p></div>
         <div class="card"><h3><small>06</small>Game Detection</h3><p>Finds your games from Steam, EA, Epic, Xbox, Ubisoft and more, launches them, and warns about anti-cheat first.</p></div>
         <div class="card"><h3><small>07</small>Graphics Settings</h3><p>Per-game Performance, Balanced and Quality recommendations, with a checklist of what to set.</p></div>
@@ -114,7 +114,8 @@
         <div><strong>Everything can be undone</strong>MTeckz saves the original value before it changes anything, and Reset everything puts it all back.</div>
         <div><strong>Light while you play</strong>About 0.4% CPU in a game, and it stops reading your drives while a game runs.</div>
         <div><strong>Updates never interrupt a game</strong>Choose when updates are offered or installed – never during a game.</div>
-        <div><strong>Private by design</strong>No account, no server, no tracking. Your settings and logs stay on your PC.</div>
+        <div><strong>Private by design</strong>No account, no server, no tracking. Your settings and logs stay on your PC, and the log only names your games and MTeckz's own parts.</div>
+        <div><strong>Works with your controller's own app</strong>Apps like GameSir's, Xbox Accessories or PlayStation Accessories keep working during a game session, and MTeckz checks that games only see one controller.</div>
       </div>
     </div>
   </section>
@@ -151,7 +152,7 @@
       </details>
       <details>
         <summary>How do updates work?</summary>
-        <div><p>MTeckz checks GitHub for new versions (when it opens and every 4 hours, or less often, or only when you ask). You choose whether it asks you, installs at a time you pick, or just shows a dot. It never updates during a game, and your settings are kept.</p></div>
+        <div><p>MTeckz checks GitHub for new versions (when it opens and every 4 hours, or less often, or only when you ask; beta testers' MTeckz checks every 10 minutes, so a new test build pops up straight away). You choose whether it asks you, installs at a time you pick, or just shows a dot. It never updates during a game, and your settings are kept.</p></div>
       </details>
       <details>
         <summary>Please read before installing</summary>
@@ -166,7 +167,7 @@
   <section id="privacy">
     <div class="wrap">
       <h2>Privacy policy</h2>
-      <p class="sub">The same policy as in MTeckz (Settings › About › Privacy policy). Version 3 (29 November 2026).</p>
+      <p class="sub">The same policy as in MTeckz (Settings › About › Privacy policy). Version 4 (29 November 2026).</p>
       <div class="card policy">
 <p><strong>The short version:</strong> MTeckz runs on your PC. It has no account and no server, it doesn't collect information about you, and it never sends anything about you or your PC anywhere.</p>
 <h4>What MTeckz reads on your PC, and why</h4>
@@ -174,7 +175,7 @@
 <h4>What MTeckz saves, and where</h4>
 <p>Everything stays on this PC, in your user folder (%APPDATA%\MTeckz-CS): your settings, controller profiles and calibration, Change history (so changes can be undone), alert history, benchmark and controller test results, notifications, and a log file. The log has your name, PC name, network addresses and account names removed before anything is written, keeps 7 days, and can be deleted any time in Settings › About › Delete my logs. If MTeckz closes because of an error, a short note about it (crash.txt) goes in the same logs folder, with the same details removed and the same 7 days; MTeckz tells you about it next time it opens and never sends it. When you uninstall MTeckz, it asks whether to delete all of this.</p>
 <h4>What MTeckz connects to</h4>
-<ul><li><strong>GitHub</strong> (github.com), to check for new versions of MTeckz and download them. It checks when MTeckz opens and every 4 hours, or less often, or only when you press Check now (Settings › Updates). MTeckz only sends its own version number. Like any website, GitHub can see your internet (IP) address; GitHub's privacy statement covers that.</li><li><strong>Network tests you start yourself</strong> (PC Optimisation › Network): pings to the address you pick, such as your router or a public DNS server, a name look-up of www.microsoft.com and a connection to 1.1.1.1 to check the internet works.</li><li><strong>Links you click</strong>, such as a driver download page or the releases page, open in your own web browser.</li></ul>
+<ul><li><strong>GitHub</strong> (github.com), to check for new versions of MTeckz and download them. It checks when MTeckz opens and every 4 hours (every 10 minutes for beta testers, so they get test builds straight away), or less often, or only when you press Check now (Settings › Updates). MTeckz only sends its own version number. Like any website, GitHub can see your internet (IP) address; GitHub's privacy statement covers that.</li><li><strong>Network tests you start yourself</strong> (PC Optimisation › Network): pings to the address you pick, such as your router or a public DNS server, a name look-up of www.microsoft.com and a connection to 1.1.1.1 to check the internet works.</li><li><strong>Links you click</strong>, such as a driver download page or the releases page, open in your own web browser.</li></ul>
 <p>That's all. No analytics, no ads, no tracking and no automatic crash reports. The Windows Update check asks Windows' own Update service, which contacts Microsoft as it normally does.</p>
 <h4>Files you export or send</h4>
 <p>Exports you make (Change history, sensor logs, benchmark results, controller tests, the system report) have your name, PC name, user folders and network addresses removed. You decide where they go.</p>
